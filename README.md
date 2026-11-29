@@ -1,7 +1,6 @@
 ## About Me
 
-Information Technology graduate (University of Novi Sad, 2026) focused on backend and full-stack development.
-Shipped 3 production-deployed web applications covering REST APIs, Clean Architecture, authentication, caching, Docker, CI/CD, and automated testing.
+Backend & full-stack developer (ASP.NET Core, React, TypeScript). IT graduate, master's student. 3 deployed apps: REST APIs, Clean Architecture, Docker, CI/CD.
 
 ## Projects
 
