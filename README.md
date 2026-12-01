@@ -1,6 +1,22 @@
-## About Me
+# Dušan Slankamenac
 
-Backend & full-stack developer (ASP.NET Core, React, TypeScript). IT graduate, master's student. 3 deployed apps: REST APIs, Clean Architecture, Docker, CI/CD.
+**Backend & Full-Stack Developer** · Zrenjanin, Serbia
+
+Backend & full-stack developer (ASP.NET Core, React, TypeScript) working as a
+Full-Stack Developer Intern at AidenAI Technologies. IT graduate, master's student
+(expected 2027). 3 deployed apps: REST APIs, Clean Architecture, Docker, CI/CD.
+
+## Experience
+
+**Full-Stack Developer Intern** · AidenAI Technologies: *Sep 2026 - Present*
+
+- Implemented role-based access control on 100% of authenticated API endpoints through
+  permission middleware plus client-side route guards, so every module has a single
+  authorization path.
+- Added audit logging for 100% of sensitive operations, including denied access attempts,
+  so every privileged action has a traceable record.
+- Defined the API's 4-layer N-Tier architecture (routes, controllers, services,
+  repositories) with all SQL confined to repositories.
 
 ## Projects
 
@@ -14,11 +30,11 @@ Backend & full-stack developer (ASP.NET Core, React, TypeScript). IT graduate, m
 
 **Languages**
 
-![Languages](https://skillicons.dev/icons?i=cs,python,ts,js)
+![Languages](https://skillicons.dev/icons?i=cs,python,php,ts,js)
 
 **Backend**
 
-![Backend](https://skillicons.dev/icons?i=dotnet,flask) ![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![REST](https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logoColor=white)
+![Backend](https://skillicons.dev/icons?i=dotnet,flask,express) ![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 **Frontend**
 
@@ -26,11 +42,17 @@ Backend & full-stack developer (ASP.NET Core, React, TypeScript). IT graduate, m
 
 **Databases**
 
-![Databases](https://skillicons.dev/icons?i=postgres) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Databases](https://skillicons.dev/icons?i=postgres,mysql) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
-**Tools**
+**Tools & DevOps**
 
 ![Tools](https://skillicons.dev/icons?i=git,github,githubactions,docker) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+
+**CMS & E-commerce**
+
+![CMS](https://skillicons.dev/icons?i=wordpress) ![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
+
+**Spoken languages:** Serbian (native) · English (advanced)
 
 ## Connect with me
 
